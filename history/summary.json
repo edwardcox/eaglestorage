@@ -5,7 +5,7 @@
     "icon": "https://eaglestorage.com.au/wp-content/uploads/2021/05/eaglelogoTRANS.png",
     "slug": "eaglestorage-com-au",
     "status": "down",
-    "uptime": "58.62%",
+    "uptime": "58.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 281,
+      "2026-12-28": 305,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -379,8 +380,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -395,9 +395,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 534,
-    "timeDay": 155,
-    "timeWeek": 146,
-    "timeMonth": 174,
+    "timeDay": 152,
+    "timeWeek": 150,
+    "timeMonth": 162,
     "timeYear": 391,
     "dailyMinutesDown": {
       "2025-12-30": 17,
@@ -416,8 +416,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 5,
-    "timeDay": 8,
-    "timeWeek": 9,
+    "timeDay": 7,
+    "timeWeek": 8,
     "timeMonth": 6,
     "timeYear": 5,
     "dailyMinutesDown": {}
@@ -434,7 +434,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 6,
-    "timeDay": 9,
+    "timeDay": 8,
     "timeWeek": 8,
     "timeMonth": 7,
     "timeYear": 6,
